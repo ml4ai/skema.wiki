@@ -20,7 +20,7 @@ python multi_file_ingester.py --sysname "CHIME" --path /path/to/root --files /pa
 ### Running as library
 ```python
 from skema.program_analysis.multi_file_ingester import process_file_system
-gromet_collection = process_file_system("CHIME", data/chime/, data/chime/system_filepaths.txt write_to_file=True)
+gromet_collection = process_file_system("CHIME", "data/chime/", "data/chime/system_filepaths.txt" write_to_file=True)
 ```
 
 ## single_file_ingester
