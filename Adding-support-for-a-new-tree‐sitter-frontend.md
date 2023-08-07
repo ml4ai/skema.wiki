@@ -33,7 +33,7 @@ language_object = Language(INSTALLED_LANGUAGES_FILEPATH, "matlab")
 ```python
 parser = Parser()
 parser.set_language(language_object)
-tree = parser.parse(bytes(self.source, "utf8"))
+tree = parser.parse(bytes(source, "utf8"))
 ```
 
 ## Notes on walking tree-sitter Tree
