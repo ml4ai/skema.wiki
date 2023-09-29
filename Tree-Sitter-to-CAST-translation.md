@@ -3,6 +3,8 @@
 ### assignment (basic)
 
 ### binary operators (2 + 3)
+
+- add unary ops to binary ops to create a general “operators”
  
 ### function def
 
