@@ -6,7 +6,7 @@ If the language you wish to use does not already have a [Tree-sitter parser](htt
 * Tree-sitter also support writing your own grammar file from scratch with the steps [shown here.](https://tree-sitter.github.io/tree-sitter/creating-parsers)
 
 **Steps**:
-1. In directory `skema/program_analysis/tree_sitter_parsers/` there are two files, `build_parsers.py` and `languages.yaml`
+1. In directory `skema/program_analysis/tree_sitter_parsers/` do the following:
 2. Add new entry to `languages.yaml`
 ```yaml
 matlab:
