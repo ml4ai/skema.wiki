@@ -1,24 +1,31 @@
-## Building the language
+## Language support
+If the language you wish to use does not already have a [Tree-sitter parser](https://tree-sitter.github.io/tree-sitter/#parsers), you can create it with a grammar for that language.
+## Building the Tree-sitter parser
 **Requirements**:
-* Git clone URL of the tree-sitter parser
+* A GitHub repository with a grammar file named `grammar.js` for the language you wish to support. 
+* Tree-sitter also support writing your own grammar file from scratch with the steps [shown here.](https://tree-sitter.github.io/tree-sitter/creating-parsers)
 
 **Steps**:
-1. Add new entry to skema/program_analysis/CAST/tree_sitter_parsers/languages.yml. 
+1. In directory `skema/program_analysis/tree_sitter_parsers/` there are two files, `build_parsers.py` and `languages.yaml`
+2. Add new entry to `languages.yaml`
 ```yaml
 matlab:
   tree_sitter_name: tree-sitter-matlab
   clone_url: https://github.com/acristoffers/tree-sitter-matlab.git
   supports_comment_extraction: True
   supports_fn_extraction: True
+  extensions:
+    - .m
 ```
-2. Run build_parsers.py. Adding an entry to languages.yml will automatically create a new command line argument for build_parsers.py.
+3. Run  `build_parsers.py`. Adding an entry to `languages.yaml` will automatically create a new command line argument for `build_parsers.py`.
 ```bash
 python  build_languages.py --matlab
 ```
+If successful, a build directory will have been created with a language object file `installed_languages.so` 
 
 ## Using the tree-sitter parser
 **Requirements:**
-* tree-sitter parser built using above steps
+* Tree-sitter language object file built using above steps
 
 **Steps:**
 1. Import the path to the tree-sitter library. 
