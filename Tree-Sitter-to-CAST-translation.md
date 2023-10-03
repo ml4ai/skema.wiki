@@ -6,7 +6,7 @@
 [Fortran Idioms](https://docs.google.com/document/d/1uoRHOhQroGUiyKVSFYihbKsTu1R4rLwMDv6n1i_9rqQ/edit#heading=h.a2avql1i5y9y)
 
 
-## MATLAB Tree Sitter idioms supported by CAST
+## MATLAB
 
 ### Assignment
 ```matlab
