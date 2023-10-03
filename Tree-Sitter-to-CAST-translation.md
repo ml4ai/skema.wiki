@@ -6,17 +6,28 @@
 [Fortran Idioms](https://docs.google.com/document/d/1uoRHOhQroGUiyKVSFYihbKsTu1R4rLwMDv6n1i_9rqQ/edit#heading=h.a2avql1i5y9y)
 
 
-## MATLAB Tree Sitter to CAST
+## MATLAB Tree Sitter idioms supported by CAST
 
-### assignment (basic)
+### Assignment
+```matlab
+x=5
+```
+Status: Completed.
 
-### binary operators (2 + 3)
+### Assignment with binary operator
+```matlab
+x=2+3
+```
+Status: In work.
+
 
 - add unary ops to binary ops to create a general “operators”
  
 ### function def
+Status: TODO.
 
 ### control flow 
+Status: TODO
 
 - if statement/conditional/etc..
 - loops (for/while/etc…)
