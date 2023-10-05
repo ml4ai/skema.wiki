@@ -10,13 +10,13 @@
 
 ### Assignment
 ```matlab
-x=5
+x=5;
 ```
 Status: Completed.
 
 ### Assignment with binary operator
 ```matlab
-x=2+3
+x=2+3;
 ```
 Status: In work.
 
