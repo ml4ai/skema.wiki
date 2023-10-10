@@ -10,21 +10,38 @@
 
 ### Assignment
 ```matlab
-x=5;
+x = 5;
 ```
 Status: Completed.
 
 ### Assignment with binary operator
 ```matlab
-x=2+3;
+x = 2 + 3;
+z = x / y + 1;
+```
+Status: Completed.
+- add unary ops to binary ops to create a general “operators”
+
+### Switch statment
+```matlab
+switch pet
+    case 'dog'
+        n = 10;
+    case 'cat'
+        n = 5;
+    case 'python'
+        n = 1;
+end
 ```
 Status: In work.
-
-
-- add unary ops to binary ops to create a general “operators”
  
 ### function def
-Status: TODO.
+```matlab
+function n = times2(input)
+    n = input * 2;
+end
+```
+Status: Planned
 
 ### control flow 
 Status: TODO
