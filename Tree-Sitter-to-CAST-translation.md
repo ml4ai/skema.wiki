@@ -22,7 +22,7 @@ z = x / y + 1;
 Status: Completed.
 - add unary ops to binary ops to create a general “operators”
 
-### Switch statment
+### Switch statement
 ```matlab
 switch pet
     case 'dog'
