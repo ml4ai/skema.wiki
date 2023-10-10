@@ -24,13 +24,13 @@ Status: Completed.
 
 ### Switch statement
 ```matlab
-switch pet
-    case 'dog'
-        n = 10;
-    case 'cat'
-        n = 5;
-    case 'python'
-        n = 1;
+switch s
+    case 'axis'
+        n = 0;
+    case 'bottom'
+        n = -1;
+    case 'top'
+        n = -2;
 end
 ```
 Status: In work.
