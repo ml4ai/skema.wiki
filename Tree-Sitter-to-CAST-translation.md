@@ -52,4 +52,40 @@ Status: TODO
 
 ## Python
 
+Main issue that tracks Python tree-sitter to CAST port: [#489](https://github.com/ml4ai/skema/issues/489)
+
 [Python Idioms](https://docs.google.com/document/d/19zjQ3LP2yUAlnJXFR8JqEwXYGMb8Pl0OHFUzwEJhglg/edit?usp=sharing)
+
+### Foundational Idioms
+
+#### Assignment
+
+Status: Complete
+
+PR: [#513](https://github.com/ml4ai/skema/pull/513)
+
+Notes: 
+
+#### Arithmetic Operations
+Status: Complete
+
+PR: [#545](https://github.com/ml4ai/skema/pull/545)
+
+Notes:
+
+#### Functions
+Status: PR Created
+
+PR: [#584](https://github.com/ml4ai/skema/pull/584)
+
+Notes:
+
+#### Conditionals
+Status: TBD (To Be Done)
+
+#### Loops
+Status: TBD
+
+### Advanced Idioms/Idioms Specific to Python
+
+TBD
