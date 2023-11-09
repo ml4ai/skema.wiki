@@ -26,10 +26,7 @@ z = x / y + 1;
 ```
 Completed: PR #[532](https://github.com/ml4ai/skema/pull/532)
 
-### Conditional
-
-
-Support CAST generation and validation testing of this code snippet: 
+### Conditions
 ```matlab 
 if x > 5
     y = 6
