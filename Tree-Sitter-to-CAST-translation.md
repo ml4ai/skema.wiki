@@ -7,20 +7,34 @@
 
 
 ## MATLAB
+The following code snippets represent MATLAB features with CAST support either completed or in progress.
 
-### Assignment
+### [Assignment](https://github.com/ml4ai/skema/pull/527)
+MATLAB does not support augmented assignment operators.
 ```matlab
 x = 5;
 ```
-Done: PR #[527](https://github.com/ml4ai/skema/pull/527)
+Completed: PR #[527](https://github.com/ml4ai/skema/pull/527)
 
 ### Assignment with binary operator
 ```matlab
-x = 2 + 3;
+y = mx + b;
 z = x / y + 1;
 ```
-Done: PR #[532](https://github.com/ml4ai/skema/pull/532)
-- add unary ops to binary ops to create a general “operators”
+Completed: PR #[532](https://github.com/ml4ai/skema/pull/532)
+
+### Conditional Logic
+Support CAST generation and validation testing of this code snippet: 
+```matlab 
+if x > 5
+    y = 6
+elseif x > 0
+    y = x
+else
+    y = 0 
+end
+```
+Completed: PR #[613](https://github.com/ml4ai/skema/pull/613)
 
 ### Switch statement
 ```matlab
@@ -33,7 +47,7 @@ switch s
         n = -2;
 end
 ```
-In progress: Issue #[561](https://github.com/ml4ai/skema/issues/561)
+In progress: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
 ### function def
 ```matlab
@@ -43,25 +57,14 @@ end
 ```
 In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
 
-## if elseif else
-Support CAST generation and validation testing of this code snippet: 
-```matlab 
-if x > 5
-    y = 6
-elseif x > 0
-    y = x
-else
-    y = 0 
-end
-```
-In progress: Issue #[593](https://github.com/ml4ai/skema/issues/593)
+
 
 
 ### control flow 
 Status: TODO
 
-- if statement/conditional/etc..
-- loops (for/while/etc…)
+- Unary operator ( -y )
+- loops (for/while/etc. )
 
 
 ## Python
