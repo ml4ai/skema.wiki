@@ -50,7 +50,8 @@ switch s
         n = -2;
 end
 ```
-In progress: PR #[634](https://github.com/ml4ai/skema/issues/634)
+- CAST has no switch statement so these are translated into conditionals
+- In progress: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
 ### function def
 ```matlab
@@ -67,8 +68,8 @@ In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
 Status: TODO
 
 - Unary operator ( -y )
-- For loops
-- (Note that while MATLAB supports while loops, CAST does not)
+- Loops (for, while, etc. )
+- (CAST has no while loop so those will need translation into a CAST supported type)
 
 ## Python
 
