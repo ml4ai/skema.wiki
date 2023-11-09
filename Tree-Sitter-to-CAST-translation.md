@@ -12,7 +12,7 @@ The following MATLAB idioms either have or will have CAST support
 ### Datatypes
 
 ### Assignment
-- MATLAB does not include augmented assignment operators such as `+=`, `%=`
+- MATLAB does not include augmented assignment operators such as `+=`, `%=` etc.
 ```matlab
 x = 6;      % literal
 y = x;      % identifier
