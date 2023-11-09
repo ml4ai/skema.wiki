@@ -7,23 +7,28 @@
 
 
 ## MATLAB
-The following code snippets represent MATLAB features with CAST support either completed or in progress.
+The following MATLAB idioms either have or will have CAST support
 
-### [Assignment](https://github.com/ml4ai/skema/pull/527)
-MATLAB does not support augmented assignment operators.
+### Datatypes
+
+### Assignment
 ```matlab
-x = 5;
+x = 6;      % literal
+y = x;      % identifier
+z = x / y;  % operator  
 ```
 Completed: PR #[527](https://github.com/ml4ai/skema/pull/527)
 
-### Assignment with binary operator
+### Operators
 ```matlab
 y = mx + b;
 z = x / y + 1;
 ```
 Completed: PR #[532](https://github.com/ml4ai/skema/pull/532)
 
-### Conditional Logic
+### Conditional
+
+
 Support CAST generation and validation testing of this code snippet: 
 ```matlab 
 if x > 5
