@@ -12,7 +12,7 @@ The following MATLAB idioms either have or will have CAST support
 ### Datatypes
 
 ### Assignment
-- MATLAB does not include augmented assignment operators such as `+=`, `%=` etc.
+- (MATLAB does not include augmented assignment operators such as `+=`, `%=` etc.)
 ```matlab
 x = 6;      % literal
 y = x;      % identifier
@@ -67,8 +67,8 @@ In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
 Status: TODO
 
 - Unary operator ( -y )
-- loops (for/while/etc. )
-
+- For loops
+- (Note that while MATLAB supports while loops, CAST does not)
 
 ## Python
 
