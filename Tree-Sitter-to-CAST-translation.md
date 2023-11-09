@@ -66,7 +66,7 @@ In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
 
 ### control flow 
 Status: TODO
-
+- matrix literal
 - Unary operator ( -y )
 - Loops (for, while, etc. )
 - (CAST has no while loop so those will need translation into a CAST supported type)
