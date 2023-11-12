@@ -63,9 +63,11 @@ end
  
 ### Function definition
 ```matlab
-function n = times2(input)
-    n = input * 2;
+function addition_demo = both(x,y)
+    both = x + y;
 end
+
+y = addition_demo (1, 3);
 ```
 In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
 
