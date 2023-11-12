@@ -33,7 +33,7 @@ x =           % Postfix operator, todo
 - Issue #[635](https://github.com/ml4ai/skema/issues/635)
 
 
-### Conditions
+### Conditionals
 ```matlab 
 if x > 5
     y = 6
