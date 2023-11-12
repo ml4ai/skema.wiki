@@ -24,10 +24,10 @@ MATLAB does not have augmented assignment operators such as `+=`, `%=`, etc.
 ```matlab
 x = y * 2;    % Binary operator.  Completed, PR #532
 x = -y;       % Unary operator.  Tests passing, Issue #635
-x = y < 5;    % Comparison operator, in work
-x = ~y        % Not operator, logical matrix inversion.  Tests passing, Issue #635
+x = y < 5;    % Comparison operator.  Tests passing, Issue #635
+x = ~y        % Not operator, logical matrix inversion.  Implement with for loop
 x(:,1) = y;   % Spread operator, implement as for loop, planned
-x =           % Postfix operator, todo
+x =           % Postfix operator, TODO
 ```
 - PR #[532](https://github.com/ml4ai/skema/pull/532)
 - Issue #[635](https://github.com/ml4ai/skema/issues/635)
@@ -59,10 +59,9 @@ end
 - CAST has no switch statement so these are translated into conditionals
 - Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
-### Loops
-MATLAB while loops are not in the Waterloo model but should be supported.
+### For loop
 ```matlab
-for k=1:8:2         % Range stepping by two
+for k=1:8:2         % Vectorized for loop with step increment
    disp(k);
 end
 for k = [10 3 5 6]  % Range of matrix literal values
@@ -71,17 +70,28 @@ end
 ```
 In progress: Issue #[639](https://github.com/ml4ai/skema/issues/639)
 
-### Functions
+### While loop
+MATLAB while loops are not in the Waterloo model but should be supported.
 ```matlab
-function addition_demo = both(x,y)
+k = 1;
+while k < 5
+    k = k + 2;
+    disp(k);
+end
+```
+TODO
+
+### Functions
+```matlab 
+function addition_demo = both(x, y)  
     both = x + y;
 end
 
 y = addition_demo (1, 3);
 ```
 In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
+
 ### Execution Control
-- For loop: TODO
 - Continue statement: TODO
 
 
