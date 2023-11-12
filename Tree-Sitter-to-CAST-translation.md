@@ -70,7 +70,7 @@ Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
 ### For loop
 ```matlab
-for k=1:8:2         % Vectorized for loop with step increment
+for k=1:8:2         % Vectorized with step increment
    disp(k);
 end
 for k = [10 3 5 6]  % Range of matrix literal values
@@ -80,7 +80,7 @@ end
 In progress: Issue #[639](https://github.com/ml4ai/skema/issues/639)
 
 ### While loop
-MATLAB while loops are not in the Waterloo model but should be supported.
+The Waterloo model does not contain while loops but these should be supported.
 ```matlab
 k = 1;
 while k < 5
