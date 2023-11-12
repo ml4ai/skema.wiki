@@ -12,11 +12,18 @@ The following MATLAB idioms either have or will have CAST support
 ### Assignment
 
 ```matlab
-x = 6;      % literal
+% completed, PR #527
+x = 6;      % literal integer
+x = 3.141;  % literal real
+x = 'Bob';  % literal string
 y = x;      % identifier
-z = x / y;  % operator  
+z = x / y;  % operator
+
+% In work, issue #636
+mat = [1 2 3 5 7 13] % literal matrix
 ```
-Completed: PR #[527](https://github.com/ml4ai/skema/pull/527)
+- PR #[527](https://github.com/ml4ai/skema/pull/527)
+- Issue #[636](https://github.com/ml4ai/skema/pull/636)
 
 ### Operators
 MATLAB does not have augmented assignment operators such as `+=`, `%=`, etc.
@@ -80,7 +87,8 @@ end
 In progress: Issue #[639](https://github.com/ml4ai/skema/issues/639)
 
 ### While loop
-The Waterloo model does not contain while loops but these should be supported.
+- The Waterloo model does not contain while loops but these should be supported.
+- CAST does not have a while loop, translate to for loop
 ```matlab
 k = 1;
 while k < 5
@@ -96,7 +104,7 @@ function addition_demo = both(x, y)
     both = x + y;
 end
 
-y = addition_demo (1, 3);
+y = addition_demo(1, 3);
 ```
 In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
 
