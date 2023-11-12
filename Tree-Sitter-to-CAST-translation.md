@@ -59,6 +59,18 @@ end
 - CAST has no switch statement so these are translated into conditionals
 - Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
+### Loops
+```matlab
+for k=1:8:2         % Range stepping by two
+   disp(k)
+   k = 100;
+end
+for k = [10 3 5 6]  % Range of matrix literal values
+   disp(k);
+end
+```
+In progress: Issue #[639](https://github.com/ml4ai/skema/issues/639)
+
 ### Functions
 ```matlab
 function addition_demo = both(x,y)
@@ -68,8 +80,6 @@ end
 y = addition_demo (1, 3);
 ```
 In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
-
-
 ### Execution Control
 - For loop: TODO
 - Continue statement: TODO
