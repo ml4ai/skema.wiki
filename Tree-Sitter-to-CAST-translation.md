@@ -12,7 +12,7 @@ The following MATLAB idioms either have or will have CAST support
 ### Datatypes
 
 ### Assignment
-- (MATLAB does not include augmented assignment operators such as `+=`, `%=` etc.)
+- (MATLAB does not have augmented assignment such as `+=`, `%=` etc.)
 ```matlab
 x = 6;      % literal
 y = x;      % identifier
@@ -21,11 +21,16 @@ z = x / y;  % operator
 Completed: PR #[527](https://github.com/ml4ai/skema/pull/527)
 
 ### Operators
-```matlab
-y = mx + b;
-z = x / y + 1;
-```
-Completed: PR #[532](https://github.com/ml4ai/skema/pull/532)
+| type | example | status
+| --- | --- | --- |
+Binary  |  `x = y * 2` |  Completed: PR #[532](https://github.com/ml4ai/skema/pull/532)  |
+Unary   |  `x = -y`   |   Tests pass: Issue #[532](https://github.com/ml4ai/skema/issues/635) |
+Comparison | `x = y < 5` |  In work
+Not  |       `inv_matrix = ~matrix`  |   Tests pass: Issue #[532](https://github.com/ml4ai/skema/issues/635) |
+Postfix  |   ...  | planned
+Spread  |   `beta_v1(:,1) = new_beta_v1;` | in work
+
+
 
 ### Conditions
 ```matlab 
@@ -51,9 +56,9 @@ switch s
 end
 ```
 - CAST has no switch statement so these are translated into conditionals
-- In progress: PR #[634](https://github.com/ml4ai/skema/issues/634)
+- Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
-### function def
+### function definition
 ```matlab
 function n = times2(input)
     n = input * 2;
