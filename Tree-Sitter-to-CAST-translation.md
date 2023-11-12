@@ -26,7 +26,7 @@ mat = [1 2 3 5 7 13] % literal matrix
 - Issue #[636](https://github.com/ml4ai/skema/pull/636)
 
 ### Operators
-MATLAB does not have augmented assignment operators such as `+=`, `%=`, etc.
+MATLAB does not have augmented assignment operators such as `+=`, `%=`, `++` etc.
 
 
 ```matlab
