@@ -21,7 +21,7 @@ y = x;      % identifier
 z = x / y;  % operator
 
 % In work, issue #636
-mat = [1 2 3 5 7 13] % literal matrix
+mat = [1 2 3 5 7 11] % literal matrix
 ```
 - PR #[527](https://github.com/ml4ai/skema/pull/527)
 - Issue #[636](https://github.com/ml4ai/skema/pull/636)
