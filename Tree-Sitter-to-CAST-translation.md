@@ -77,8 +77,9 @@ switch x
 end
 ```
 Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
- 
-### For loop
+
+### Loops 
+#### For loop
 ```matlab
 for k=1:8:2         % Vectorized with step increment
    disp(k);
@@ -89,7 +90,7 @@ end
 ```
 In progress: Issue #[639](https://github.com/ml4ai/skema/issues/639)
 
-### While loop
+#### While loop
 - The Waterloo model does not contain while loops but these should be supported.
 - CAST does not have a while loop, translate to for loop
 ```matlab
