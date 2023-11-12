@@ -45,7 +45,7 @@ end
 ```
 Completed: PR #[613](https://github.com/ml4ai/skema/pull/613)
 
-### Switch statements
+### Switch
 ```matlab
 switch s
     case 'axis'
