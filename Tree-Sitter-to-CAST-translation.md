@@ -21,43 +21,52 @@ Completed: PR #[527](https://github.com/ml4ai/skema/pull/527)
 ### Operators
 MATLAB does not have augmented assignment operators such as `+=`, `%=`, etc.
 
+
 ```matlab
-x = y * 2;    % Binary operator.  Completed, PR #532
-x = -y;       % Unary operator.  Tests passing, Issue #635
-x = y < 5;    % Comparison operator.  Tests passing, Issue #635
-x = ~y        % Not operator, logical matrix inversion.  Implement with for loop
-x(:,1) = y;   % Spread operator, implement as for loop, planned
-x =           % Postfix operator, TODO
+% completed, PR #532
+x = y * 2;    % Binary operator.
+
+% Ready to PR, Issue #635 
+x = -y;       % Unary operator.
+x = y < 5;    % Comparison operator.
+z = x && y;   % Boolean operator.
+
+% In work, translating to for loops
+x = ~y;       % Not operator, logical matrix inversion.
+x(:,1) = y;   % Spread operator.
+
+% TODO
+x = y';       % Postfix operator
 ```
+
 - PR #[532](https://github.com/ml4ai/skema/pull/532)
 - Issue #[635](https://github.com/ml4ai/skema/issues/635)
 
-
 ### Conditionals
 ```matlab 
-if x > 5
-    y = 6
-elseif x > 0
-    y = x
+if x == 'one'
+    n = 1;
+elseif x == 'two'
+    n = 2;
 else
-    y = 0 
+    n = 0;
 end
 ```
 Completed: PR #[613](https://github.com/ml4ai/skema/pull/613)
 
 ### Switch
+CAST has no switch statement so these are translated into conditionals
 ```matlab
-switch s
-    case 'axis'
+switch x
+    case 'one'   % if
+        n = 1;
+    case 'two'   % elseif
+        n = 2;
+    otherwise    % else
         n = 0;
-    case 'bottom'
-        n = -1;
-    case 'top'
-        n = -2;
 end
 ```
-- CAST has no switch statement so these are translated into conditionals
-- Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
+Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
 ### For loop
 ```matlab
