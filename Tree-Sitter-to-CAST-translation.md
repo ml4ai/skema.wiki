@@ -21,7 +21,7 @@ z = x / y;  % operator
 Completed: PR #[527](https://github.com/ml4ai/skema/pull/527)
 
 ### Operators
-MATLAB does not have augmented assignment operators such as `+=`, `%=` etc.
+MATLAB does not have augmented assignment operators such as `+=`, `%=`, etc.
 
 ```matlab
 x = y * 2;    % Binary operator.  Completed, PR #532
