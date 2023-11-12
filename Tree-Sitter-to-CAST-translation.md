@@ -9,8 +9,6 @@
 ## MATLAB
 The following MATLAB idioms either have or will have CAST support
 
-### Datatypes
-
 ### Assignment
 
 ```matlab
@@ -47,7 +45,7 @@ end
 ```
 Completed: PR #[613](https://github.com/ml4ai/skema/pull/613)
 
-### Switch statement
+### Switch statements
 ```matlab
 switch s
     case 'axis'
@@ -61,7 +59,7 @@ end
 - CAST has no switch statement so these are translated into conditionals
 - Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
-### Function definition
+### Functions
 ```matlab
 function addition_demo = both(x,y)
     both = x + y;
@@ -72,14 +70,10 @@ y = addition_demo (1, 3);
 In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
 
 
+### Execution Control
+- For loop: TODO
+- Continue statement: TODO
 
-
-### control flow 
-Status: TODO
-- matrix literal
-- Unary operator ( -y )
-- Loops (for, while, etc. )
-- (CAST has no while loop so those will need translation into a CAST supported type)
 
 ## Python
 
