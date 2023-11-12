@@ -61,7 +61,7 @@ end
 - CAST has no switch statement so these are translated into conditionals
 - Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
-### function definition
+### Function definition
 ```matlab
 function n = times2(input)
     n = input * 2;
