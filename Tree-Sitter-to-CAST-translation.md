@@ -12,7 +12,7 @@ The following MATLAB idioms either have or will have CAST support
 ### Datatypes
 
 ### Assignment
-- (MATLAB does not have augmented assignment such as `+=`, `%=` etc.)
+
 ```matlab
 x = 6;      % literal
 y = x;      % identifier
@@ -21,15 +21,18 @@ z = x / y;  % operator
 Completed: PR #[527](https://github.com/ml4ai/skema/pull/527)
 
 ### Operators
-| type | example | status
-| --- | --- | --- |
-Binary  |  `x = y * 2` |  Completed: PR #[532](https://github.com/ml4ai/skema/pull/532)  |
-Unary   |  `x = -y`   |   Tests pass: Issue #[635](https://github.com/ml4ai/skema/issues/635) |
-Comparison | `x = y < 5` |  In work
-Not  |       `inv_matrix = ~matrix`  |   Tests pass: Issue #[635](https://github.com/ml4ai/skema/issues/635) |
-Postfix  |   ...  | planned
-Spread  |   `beta_v1(:,1) = new_beta_v1;` | in work
+MATLAB does not have augmented assignment operators such as `+=`, `%=` etc.
 
+```matlab
+x = y * 2;    % Binary operator.  Completed, PR #532
+x = -y;       % Unary operator.  Tests passing, Issue #635
+x = y < 5;    % Comparison operator, in work
+x = ~y        % Not operator, logical matrix inversion.  Tests passing, Issue #635
+x(:,1) = y;   % Spread operator, implement as for loop, planned
+x =           % Postfix operator, todo
+```
+- PR #[532](https://github.com/ml4ai/skema/pull/532)
+- Issue #[635](https://github.com/ml4ai/skema/issues/635)
 
 
 ### Conditions
