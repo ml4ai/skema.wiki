@@ -51,6 +51,8 @@ x = y';       % Postfix operator
 - Issue #[635](https://github.com/ml4ai/skema/issues/635)
 
 ### Conditionals
+
+#### if elseif else
 ```matlab 
 if x == 'one'
     n = 1;
@@ -62,7 +64,7 @@ end
 ```
 Completed: PR #[613](https://github.com/ml4ai/skema/pull/613)
 
-### Switch
+#### Switch
 CAST has no switch statement so these are translated into conditionals
 ```matlab
 switch x
