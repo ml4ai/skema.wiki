@@ -60,10 +60,10 @@ end
 - Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
  
 ### Loops
+MATLAB while loops are not in the Waterloo model but should be supported.
 ```matlab
 for k=1:8:2         % Range stepping by two
-   disp(k)
-   k = 100;
+   disp(k);
 end
 for k = [10 3 5 6]  % Range of matrix literal values
    disp(k);
