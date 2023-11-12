@@ -16,6 +16,7 @@ The following MATLAB idioms either have or will have CAST support
 x = 6;      % literal integer
 x = 3.141;  % literal real
 x = 'Bob';  % literal string
+x = true;   % literal boolean
 y = x;      % identifier
 z = x / y;  % operator
 
