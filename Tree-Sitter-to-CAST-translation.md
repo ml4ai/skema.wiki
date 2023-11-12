@@ -24,9 +24,9 @@ Completed: PR #[527](https://github.com/ml4ai/skema/pull/527)
 | type | example | status
 | --- | --- | --- |
 Binary  |  `x = y * 2` |  Completed: PR #[532](https://github.com/ml4ai/skema/pull/532)  |
-Unary   |  `x = -y`   |   Tests pass: Issue #[532](https://github.com/ml4ai/skema/issues/635) |
+Unary   |  `x = -y`   |   Tests pass: Issue #[635](https://github.com/ml4ai/skema/issues/635) |
 Comparison | `x = y < 5` |  In work
-Not  |       `inv_matrix = ~matrix`  |   Tests pass: Issue #[532](https://github.com/ml4ai/skema/issues/635) |
+Not  |       `inv_matrix = ~matrix`  |   Tests pass: Issue #[635](https://github.com/ml4ai/skema/issues/635) |
 Postfix  |   ...  | planned
 Spread  |   `beta_v1(:,1) = new_beta_v1;` | in work
 
