@@ -79,6 +79,7 @@ end
 Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
 
 ### Loops 
+MATLAB loops of all types will be translated into CAST Loop nodes.
 #### For loop
 ```matlab
 for k=1:8:2         % Vectorized with step increment
@@ -91,8 +92,7 @@ end
 In progress: Issue #[639](https://github.com/ml4ai/skema/issues/639)
 
 #### While loop
-- The Waterloo model does not contain while loops but these should be supported.
-- CAST does not have a while loop, translate to for loop
+The Waterloo model does not contain while loops but these should be supported.
 ```matlab
 k = 1;
 while k < 5
