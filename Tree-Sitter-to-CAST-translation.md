@@ -12,19 +12,15 @@ The following MATLAB idioms either have or will have CAST support
 ### Assignment
 
 ```matlab
-% completed, PR #527
-x = 6;      % literal integer
-x = 3.141;  % literal real
-x = 'Bob';  % literal string
-x = true;   % literal boolean
-y = x;      % identifier
-z = x / y;  % operator
-
-% In work, issue #636
-mat = [2 3 5 7 11] % literal matrix
+x = 6;       % literal integer
+x = 3.141;   % literal real
+x = 'Bob';   % literal string
+x = true;    % literal boolean
+y = x;       % identifier
+z = x / y;   % operator
+m = [2 3 11] % matrix
 ```
-- PR #[527](https://github.com/ml4ai/skema/pull/527)
-- Issue #[636](https://github.com/ml4ai/skema/pull/636)
+Completed, PR #[527](https://github.com/ml4ai/skema/pull/527), [641](https://github.com/ml4ai/skema/pull/641)
 
 ### Operators
 MATLAB does not have augmented assignment operators such as `+=`, `%=`, `++` etc.
@@ -34,7 +30,7 @@ MATLAB does not have augmented assignment operators such as `+=`, `%=`, `++` etc
 % completed, PR #532
 x = y * 2;    % Binary operator.
 
-% Ready to PR, Issue #635 
+% In review, PR #641 
 x = -y;       % Unary operator.
 x = y < 5;    % Comparison operator.
 z = x && y;   % Boolean operator.
@@ -47,8 +43,8 @@ x(:,1) = y;   % Spread operator.
 x = y';       % Postfix operator
 ```
 
-- PR #[532](https://github.com/ml4ai/skema/pull/532)
-- Issue #[635](https://github.com/ml4ai/skema/issues/635)
+- PR #[532](https://github.com/ml4ai/skema/pull/532), [641](https://github.com/ml4ai/skema/pull/641)
+
 
 ### Conditionals
 
@@ -76,7 +72,7 @@ switch x
         n = 0;
 end
 ```
-Review pending: PR #[634](https://github.com/ml4ai/skema/issues/634)
+Completed, PR #[634](https://github.com/ml4ai/skema/issues/634)
 
 ### Loops 
 MATLAB loops of all types will be translated into CAST Loop nodes.
@@ -103,14 +99,21 @@ end
 TODO
 
 ### Functions
+
+#### Definition
 ```matlab 
 function addition_demo = both(x, y)  
     both = x + y;
 end
+```
+In progress, Issue #[562](https://github.com/ml4ai/skema/issues/562)
 
+#### Call
+```matlab 
 y = addition_demo(1, 3);
 ```
-In progress: Issue #[562](https://github.com/ml4ai/skema/issues/562)
+Completed, PR #[641](https://github.com/ml4ai/skema/pull/641)
+
 
 ### Execution Control
 - Continue statement: TODO
