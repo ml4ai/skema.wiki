@@ -106,7 +106,7 @@ function addition_demo = both(x, y)
     both = x + y;
 end
 ```
-In progress, Issue #[562](https://github.com/ml4ai/skema/issues/562)
+Completed, PR #[671](https://github.com/ml4ai/skema/pull/671)
 
 #### Call
 ```matlab 
@@ -114,6 +114,12 @@ y = addition_demo(1, 3);
 ```
 Completed, PR #[641](https://github.com/ml4ai/skema/pull/641)
 
+### Commands
+```matlab 
+clear all;
+reset
+```
+Completed, PR #[641](https://github.com/ml4ai/skema/pull/641)
 
 ### Execution Control
 - Continue statement: TODO
