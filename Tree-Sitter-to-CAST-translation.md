@@ -12,13 +12,13 @@ The following MATLAB idioms either have or will have CAST support
 ### Assignment
 
 ```matlab
-x = 6;       % literal integer
-x = 3.141;   % literal real
-x = 'Bob';   % literal string
-x = true;    % literal boolean
-y = x;       % identifier
-z = x / y;   % operator
-m = [2 3 11] % matrix
+x = 6;        % literal integer
+x = 3.141;    % literal real
+x = 'Bob';    % literal string
+x = true;     % literal boolean
+y = x;        % identifier
+z = x / y;    % operator
+m = [2 3 11]; % matrix
 ```
 Completed: PR #[527](https://github.com/ml4ai/skema/pull/527), [641](https://github.com/ml4ai/skema/pull/641)
 
@@ -108,7 +108,7 @@ Completed: PR #[641](https://github.com/ml4ai/skema/pull/641)
 ### Commands
 ```matlab 
 clear all;
-reset
+reset;
 ```
 Completed: PR #[641](https://github.com/ml4ai/skema/pull/641)
 
