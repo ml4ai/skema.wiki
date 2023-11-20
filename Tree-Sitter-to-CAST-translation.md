@@ -27,24 +27,21 @@ MATLAB does not have augmented assignment operators such as `+=`, `%=`, `++` etc
 
 
 ```matlab
-% completed, PR #532
+% PR #532
 x = y * 2;    % Binary operator.
 
-% In review, PR #641 
+% PR #641 
 x = -y;       % Unary operator.
 x = y < 5;    % Comparison operator.
 z = x && y;   % Boolean operator.
 
-% In work, translating to for loops
+% PR #671
 x = ~y;       % Not operator, logical matrix inversion.
 x(:,1) = y;   % Spread operator.
-
-% TODO
 x = y';       % Postfix operator
 ```
 
-- PR #[532](https://github.com/ml4ai/skema/pull/532), [641](https://github.com/ml4ai/skema/pull/641)
-
+- PR #[532](https://github.com/ml4ai/skema/pull/532), [641](https://github.com/ml4ai/skema/pull/641),  [671](https://github.com/ml4ai/skema/pull/671)
 
 ### Conditionals
 
