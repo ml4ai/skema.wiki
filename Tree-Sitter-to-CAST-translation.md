@@ -156,30 +156,33 @@ Status: TBD
 
 ### Advanced Idioms/Idioms Specific to Python
 
-#### Comprehensions (List/Dict/Lambdas)
+## Comprehensions (List/Dict/Lambdas)
 
-#### Classes
+## Classes
 
-## Calls to super()
-## Inheritance
+#### Calls to super()
+#### Inheritance
 
-#### Advanced Function Definitions
+## Advanced Function Definitions
 
-## Nested function definitions
-## Star and Double-Star operators
-## Default Arguments
-## Keyword Args
+#### Nested function definitions
+#### Star and Double-Star operators
+#### Default Arguments
+#### Keyword Args
 
-#### Imports
+## Imports
 
-#### Slicing
+## Slicing
 
-## List/Array Slicing
+#### List/Array Slicing
 
-#### Decorators/Descriptors
+## Decorators/Descriptors
 
-#### Generators
+## Generators
 
-#### Exception Handling
+## Exception Handling
 
-#### With Clauses
+## With Clauses
+
+## Variable introduction/declaration within conditionals
+Initializing a variable within the bodies of a conditional, and then using it beyond the conditional. Currently only shows up in one instance in the Bucky model (nonvaccs variable). This requires more thought as to how to handle.
