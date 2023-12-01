@@ -147,11 +147,39 @@ PR: [#584](https://github.com/ml4ai/skema/pull/584)
 Notes:
 
 #### Conditionals
-Status: TBD (To Be Done)
+Status: PR Created
+
+PR: [#711](https://github.com/ml4ai/skema/pull/711)
 
 #### Loops
 Status: TBD
 
 ### Advanced Idioms/Idioms Specific to Python
 
-TBD
+#### Comprehensions (List/Dict/Lambdas)
+
+#### Classes
+
+## Calls to super()
+## Inheritance
+
+#### Advanced Function Definitions
+
+## Nested function definitions
+## Star and Double-Star operators
+## Default Arguments
+## Keyword Args
+
+#### Imports
+
+#### Slicing
+
+## List/Array Slicing
+
+#### Decorators/Descriptors
+
+#### Generators
+
+#### Exception Handling
+
+#### With Clauses
