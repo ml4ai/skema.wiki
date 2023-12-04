@@ -68,17 +68,17 @@ Completed, PR #[634](https://github.com/ml4ai/skema/issues/634)
 ### For Loops
 MATLAB for loops reach their ending values
 ```matlab
-% Implicit step increment of 1, will iterate values (1, 2, 3, 4, 5)
+% Implicit step increment of 1, will display values (1, 2, 3, 4, 5)
 for i=1:5  
     disp(i);
 end
 
-% Explicit step increment of 2, will iterate values (0, 2, 4, 8)
+% Explicit step increment of 2, will display values (0, 2, 4, 8)
 for j=0:2:8 
     disp(j);
 end
 
-% Range of matrix literal values, will iterate values (10, 3, 5 6)
+% Range of matrix literal values, will display values (10, 3, 5 6)
 for k = [10 3 5 6]
     disp(k);
 end
