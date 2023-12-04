@@ -65,28 +65,26 @@ end
 ```
 Completed, PR #[634](https://github.com/ml4ai/skema/issues/634)
 
-### Loops 
-MATLAB loops of all types will be translated into CAST Loop nodes.
-#### For
+### For Loops 
 ```matlab
-for k=1:8:2         % Vectorized with step increment
-   disp(k);
+% Implicit step increment of 1, will iterate values (1, 2, 3, 4, 5)
+for i=1:5  
+    disp(i);
 end
-for k = [10 3 5 6]  % Range of matrix literal values
-   disp(k);
+
+% Vectorized with step increment, will iterate values (0, 2, 4, 8)
+for j=0:2:8 
+    disp(j);
+end
+
+% Range of matrix literal values, will iterate values (10, 3, 5 6)
+for k = [10 3 5 6]
+    disp(k);
 end
 ```
 In progress: Issue #[639](https://github.com/ml4ai/skema/issues/639)
 
-#### While
-The Waterloo model does not contain while loops but these should be supported.
-```matlab
-k = 1;
-while k < 5
-    k = k + 2;
-    disp(k);
-end
-```
+
 TODO
 
 ### Functions
